@@ -1,0 +1,12 @@
+{
+  "raw_ads": 268255,
+  "valid_ads": 264655,
+  "image_files_found": 61827,
+  "ads_with_front_image": 55607,
+  "ads_with_image_file": 55607,
+  "split_counts": {
+    "val": 8373,
+    "test": 8394,
+    "train": 38840
+  }
+}

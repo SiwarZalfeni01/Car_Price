@@ -1,0 +1,25 @@
+﻿Collecting pyspark==3.5.7
+  Using cached pyspark-3.5.7-py2.py3-none-any.whl
+Collecting py4j==0.10.9.7 (from pyspark==3.5.7)
+  Using cached py4j-0.10.9.7-py2.py3-none-any.whl.metadata (1.5 kB)
+Using cached py4j-0.10.9.7-py2.py3-none-any.whl (200 kB)
+Installing collected packages: py4j, pyspark
+  Attempting uninstall: py4j
+    Found existing installation: py4j 0.10.9.9
+    Not uninstalling py4j at c:\python312\lib\site-packages, outside environment C:\Users\pc\Downloads\Multimodal_Car_Price\Multimodal_Car_Price\.venv
+    Can't uninstall 'py4j'. No files were found to uninstall.
+  Attempting uninstall: pyspark
+    Found existing installation: pyspark 4.3.0
+    Not uninstalling pyspark at c:\python312\lib\site-packages, outside environment C:\Users\pc\Downloads\Multimodal_Car_Price\Multimodal_Car_Price\.venv
+    Can't uninstall 'pyspark'. No files were found to uninstall.
+Successfully installed py4j-0.10.9.7 pyspark-3.5.7
+python.exe : 
+Au caractère Ligne:15 : 1958
++ ... M = 'dumb'; & ".\.venv\Scripts\python.exe" -m pip install "pyspark==3 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[notice] A new release of pip is available: 24.0 -> 26.3.1
+[notice] To update, run: C:\Users\pc\Downloads\Multimodal_Car_Price\Multimodal_Car_Price\.venv\Scripts\python.exe -m 
+pip install --upgrade pip

@@ -1,0 +1,9 @@
+data/raw/
+data/processed/cnn_features_*.npz
+data/processed/manifest.parquet/
+frontend/node_modules/
+frontend/dist/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.venv/

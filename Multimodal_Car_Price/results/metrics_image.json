@@ -1,0 +1,36 @@
+{
+  "val": {
+    "MAE": 5929.813891862014,
+    "RMSE": 13569.084174242722,
+    "R2": 0.5392921345787745,
+    "MAPE_%": 40.77058237747387,
+    "n": 8373
+  },
+  "test": {
+    "MAE": 6038.953808295505,
+    "RMSE": 14907.021220817778,
+    "R2": 0.5017267196265367,
+    "MAPE_%": 39.46271454738788,
+    "n": 8394
+  },
+  "best_epoch": 31,
+  "args": {
+    "model": "image",
+    "manifest": "C:\\Users\\pc\\Downloads\\Multimodal_Car_Price\\Multimodal_Car_Price\\data\\processed\\manifest.csv",
+    "models_dir": "C:\\Users\\pc\\Downloads\\Multimodal_Car_Price\\Multimodal_Car_Price\\models",
+    "results_dir": "C:\\Users\\pc\\Downloads\\Multimodal_Car_Price\\Multimodal_Car_Price\\results",
+    "epochs": "60",
+    "batch_size": "8",
+    "lr": "0.001",
+    "weight_decay": "0.0001",
+    "patience": "8",
+    "unfreeze_last": "0",
+    "no_cache": "False",
+    "no_pretrained": "False",
+    "max_samples": "0",
+    "num_workers": "2",
+    "device": "auto",
+    "seed": "42",
+    "refit_preprocessor": "False"
+  }
+}

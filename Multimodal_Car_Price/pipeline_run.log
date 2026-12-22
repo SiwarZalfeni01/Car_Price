@@ -1,0 +1,53 @@
+﻿.\.venv\Scripts\python.exe : WARNING: Using incubator modules: jdk.incubator.vector
+Au caractère Ligne:15 : 2074
++ ... ARK_PYTHON; .\.venv\Scripts\python.exe -m src.preprocessing.spark_pip ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (WARNING: Using ...ncubator.vector:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+26/12/19 20:32:30 WARN Shell: Did not find winutils.exe: java.io.FileNotFoundException: java.io.FileNotFoundException: 
+HADOOP_HOME and hadoop.home.dir are unset. -see https://cwiki.apache.org/confluence/display/HADOOP2/WindowsProblems
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+C:\Python312\Lib\site-packages\pyspark\testing\utils.py:127: FutureWarning: PySpark does not yet fully support pandas 
+>= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+26/12/19 20:32:34 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java 
+classes where applicable
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\pc\Downloads\Multimodal_Car_Price\Multimodal_Car_Price\src\preprocessing\spark_pipeline.py", line 
+344, in <module>
+    main()
+  File "C:\Users\pc\Downloads\Multimodal_Car_Price\Multimodal_Car_Price\src\preprocessing\spark_pipeline.py", line 
+339, in main
+    run_pipeline(spark, a.csv_dir, a.images_dir, a.out_dir, root, require_images=not a.keep_ads_without_file)
+  File "C:\Users\pc\Downloads\Multimodal_Car_Price\Multimodal_Car_Price\src\preprocessing\spark_pipeline.py", line 
+258, in run_pipeline
+    tables = load_tables(spark, csv_dir)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Downloads\Multimodal_Car_Price\Multimodal_Car_Price\src\preprocessing\spark_pipeline.py", line 73, 
+in load_tables
+    "ad": read("Ad_table.csv"),
+          ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Downloads\Multimodal_Car_Price\Multimodal_Car_Price\src\preprocessing\spark_pipeline.py", line 70, 
+in <lambda>
+    spark.read.option("header", True).option("inferSchema", False).option("escape", '"').csv(str(csv_dir / name))
+  File "C:\Python312\Lib\site-packages\pyspark\sql\readwriter.py", line 899, in csv
+    return self._df(self._jreader.csv(self._spark._sc._jvm.PythonUtils.toSeq(path)))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\site-packages\py4j\java_gateway.py", line 1362, in __call__
+    return_value = get_return_value(
+                   ^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\site-packages\pyspark\errors\exceptions\captured.py", line 262, in deco
+    raise converted from None
+pyspark.errors.exceptions.captured.AnalysisException: [PATH_NOT_FOUND] Path does not exist: 
+file:/C:/Users/pc/Downloads/Multimodal_Car_Price/Multimodal_Car_Price/data/raw/csv/Ad_table.csv. SQLSTATE: 42K03
+Opération réussie : le processus de PID 17060 (processus enfant de PID 16992) a été
+arrêté.
+Opération réussie : le processus de PID 16992 (processus enfant de PID 6932) a été
+arrêté.
+Opération réussie : le processus de PID 6932 (processus enfant de PID 11868) a été
+arrêté.
